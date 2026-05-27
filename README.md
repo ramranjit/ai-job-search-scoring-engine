@@ -68,7 +68,7 @@ API with persistent storage. Features include daily job feed with
 scored roles, application tracker with status management, company 
 outreach pipeline, and the scoring rubric always visible.
 
-App link: [Job Search Hub](https://claude.site/artifacts/your-artifact-url-here)
+App link: [Job Search Hub](https://claude.ai/public/artifacts/41ddd6a3-4a9e-466e-b428-72e1159b51e1)
 
 ## Tools Used
 
